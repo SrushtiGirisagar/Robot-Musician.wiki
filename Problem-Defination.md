@@ -24,7 +24,9 @@ Users: Guide
 |14.|How to indicate the battery status?|Buzzing sound|Function|
 |15.|What should be the source of music to the robot?|Mobile application|Objective|
 |16.|What is the screen length of your mobile phone?|5.9|Constraint|
-|17.|How long you want the music to be played?|3-4 mins|Objective|
+|17.|How long you want the music to be played?|3-4 mins|Constraint|
+|18.|Do you want any extra feature?|Safety of tablet screen|Objective|
+|19.|Do you want a slot in the robot to place your tablet?|Yes|Function| 
 
 ## Pair-wise Comparison Chart
 
