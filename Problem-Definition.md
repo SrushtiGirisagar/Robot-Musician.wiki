@@ -47,7 +47,7 @@ Users: Guide
 |Extra features|0|0|0|****|0|
 
 ### Problem Definition Version 1.1
-Design a robot musician such that it play a piano and some particular tunes for 3-4 minutes.
+Design a robot musician such that it play rock tune on a piano without harming the screen of the tablet in less than 4 minutes.
 
 ##Constraints
 1. The size of the robot should be 10 X 6 X 12 inches.
@@ -59,7 +59,7 @@ Design a robot musician such that it play a piano and some particular tunes for 
 1. The robot should play only one instrument.
  
 ### Problem Definition Version 1.2
-Design a robot musician such that it play a piano and some particular tunes for 3-4 minutes.It's size should not be more than 10 X 6 X 12 inches,it should weight 2-3 kg's and plays only 3-4 tunes.
+Design a robot musician such that it plays a piano and some particular tunes for 3-4 minutes,It's size should not be more than 10 X 6 X 12 inches,it should weigh about 2-3 kg's and plays only 3-4 tunes,the screen of the tablet should be 6.3 inch's,it should be connected to external speakers,the budget should range between Rs.8000 to Rs.10000.
 
 ## Functions
 1. The robot is controlled by remote.
@@ -68,6 +68,6 @@ Design a robot musician such that it play a piano and some particular tunes for 
 1. The robot should repeat particular tunes.
 1. The robot should show the battery status.
 1. The robot should have the slot to place the tablet.
-
+1. The robot should have the LED lighting on each finger.
 ### Problem Definition Version 1.3 
-Design a robot musician such that it play a piano and some particular tunes for 3-4 minutes.It's size should not be more than 10 X 6 X 12 inches,it should weight 2-3 kg's and plays only 3-4 tunes.It should change the song on its own and it should be controlled by remote.
+Design a robot musician such that it plays a piano with remote controller and its shows the music notations and also shows the battery status of the robot musician and the other feature is, it has slot to hold the tablet and has LED lights on each finger.
