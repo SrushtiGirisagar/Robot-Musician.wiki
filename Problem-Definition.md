@@ -23,7 +23,7 @@ Users: Guide
 |13.|Do you want an option to repeat a particular tune?|Yes|Function|
 |14.|How to indicate the battery status?|Buzzing sound|Function|
 |15.|What should be the source of music to the robot?|Mobile application|Objective|
-|16.|What is the screen length of your mobile phone?|5.9|Constraint|
+|16.|What is the screen length of your tablet?|6.3 inches|Constraint|
 |17.|How long you want the music to be played?|less than 4 mins|Objective|
 |18.|Do you want any extra feature?|Safety of tablet screen|Objective|
 |19.|Do you want a slot in the robot to place your tablet?|Yes|Function| 
@@ -33,7 +33,9 @@ Users: Guide
 1. The robot should play piano.
 1. The robot should not harm the screen of the tablet.
 1. The robot should play the tune in less than 4 minutes.
-1. 
+1. The robot should play rock tune.
+1. The robot should be used for general use.
+1. The robot should play the instrument through tablet.
 
 ## Pair-wise Comparison Chart
 
@@ -44,12 +46,28 @@ Users: Guide
 |Duration of music|0|0|****|1|1|
 |Extra features|0|0|0|****|0|
 
-## Problem Definition Statements
-### Version 1.1
+### Problem Definition Version 1.1
 Design a robot musician such that it play a piano and some particular tunes for 3-4 minutes.
 
-### Version 1.2
+##Constraints
+1. The size of the robot should be 10 X 6 X 12 inches.
+1. The cost of robot should lie within range of Rs 8,000 to Rs 10,000.
+1. The minimum weight of the robots should be 2-3 kg's.
+1. The robot should play at least 3-4 tunes.
+1. The robot should be connected with external speakers.
+1. The screen display of the tablet is 6.3 inches.
+1. The robot should play only one instrument.
+ 
+### Problem Definition Version 1.2
 Design a robot musician such that it play a piano and some particular tunes for 3-4 minutes.It's size should not be more than 10 X 6 X 12 inches,it should weight 2-3 kg's and plays only 3-4 tunes.
 
-### Version 1.3 
+## Functions
+1. The robot is controlled by remote.
+1. It should change the song on it's own.
+1. The robot should show the music notation.
+1. The robot should repeat particular tunes.
+1. The robot should show the battery status.
+1. The robot should have the slot to place the tablet.
+
+### Problem Definition Version 1.3 
 Design a robot musician such that it play a piano and some particular tunes for 3-4 minutes.It's size should not be more than 10 X 6 X 12 inches,it should weight 2-3 kg's and plays only 3-4 tunes.It should change the song on its own and it should be controlled by remote.
