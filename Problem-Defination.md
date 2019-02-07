@@ -10,7 +10,7 @@ Users: Guide
 |-----|------------|----------------|----------|
 |1.|Which musical instrument you expect the robot to play?|Piano|Objective|
 |2.|What should be the minimum size of the robot?|10 X 6 X 12 inches|Constraint|
-|3.|Do you what the robot to play only particular tune?|Yes|Objective| 
+|3.|Do you what the robot to play only rock tune?|Yes|Objective| 
 |4.|Do you want your robot to be remote controlled?|Yes|Function|
 |5.|Do you want it for professional use or personal use?|Personal|Objective|
 |6.|Is your company funding or yourself?|Myself|Constraint|
