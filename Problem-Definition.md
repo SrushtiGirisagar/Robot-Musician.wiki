@@ -34,7 +34,7 @@ Users: Guide
 1. The robot should not harm the screen of the tablet.
 1. The robot should play the tune in less than 4 minutes.
 1. The robot should play rock tune.
-1. The robot should be used for general use.
+1. The robot should be used for personal use.
 1. The robot should play the instrument through tablet.
 
 ## Pair-wise Comparison Chart
