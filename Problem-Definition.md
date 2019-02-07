@@ -69,5 +69,7 @@ Design a robot musician such that it plays a piano and some particular tunes for
 1. The robot should show the battery status.
 1. The robot should have the slot to place the tablet.
 1. The robot should have the LED lighting on each finger.
+
 ### Problem Definition Version 1.3 
-Design a robot musician such that it plays a piano with remote controller and its shows the music notations and also shows the battery status of the robot musician and the other feature is, it has slot to hold the tablet and has LED lights on each finger.
+Design a robot musician such that it plays a piano and some particular tunes for 3-4 minutes,It's size should not be more than 10 X 6 X 12 inches,it should weigh about 2-3 kg's and plays only 3-4 tunes,the screen of the tablet should be 6.3 inch's,it should be connected to external speakers,the budget should range between Rs.8000 to Rs.10000.
+It should be controlled with remote and its shows the music notations and also shows the battery status of the robot musician and the other feature is, it has slot to hold the tablet and has LED lights on each finger.
