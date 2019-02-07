@@ -18,23 +18,31 @@ Users: Guide
 |8.|What should be the minimum number of tunes played by the robot?|3-4 tunes|Constraint|
 |9.|Do you want the robot to change the song on its own?|Yes|Function|
 |10.|What system should be present to change the music after completion?|Automatic|Function|
-|11.|How do you connect the musical robot with external speakers?|Bluetooth(Wireless)|Function|
+|11.|Do you want the connection of external speakers to the robot?|Bluetooth(Wireless)|constraint|
 |12.|Do you want to display the music notation on the screen?|Yes|Function|
 |13.|Do you want an option to repeat a particular tune?|Yes|Function|
 |14.|How to indicate the battery status?|Buzzing sound|Function|
 |15.|What should be the source of music to the robot?|Mobile application|Objective|
 |16.|What is the screen length of your mobile phone?|5.9|Constraint|
-|17.|How long you want the music to be played?|less than 4 mins|Constraint|
+|17.|How long you want the music to be played?|less than 4 mins|Objective|
 |18.|Do you want any extra feature?|Safety of tablet screen|Objective|
 |19.|Do you want a slot in the robot to place your tablet?|Yes|Function| 
+|20.|Dou you want only one instrument or multiple instruments to be played by robot?|One|Constraint|
+
+### Objectives 
+1. The robot should play piano.
+1. The robot should not harm the screen of the tablet.
+1. The robot should play the tune in less than 4 minutes.
+1. 
 
 ## Pair-wise Comparison Chart
 
-|Objective|Musical Instrument|Particular tunes|Duration of music|score|
-|---------|------------------|----------------|-----------------|-----|
-|Musical instrument|****|1|0|1|
-|particular tunes|1|****|1|2|
-|Duration of music|0|1|****|1|
+|Objective|Musical Instrument|Tunes|Duration of music|Extra features|score|
+|---------|------------------|------|-----------|-----------------|-----|
+|Musical instrument|****|1|1|1|3|
+|Tunes|0|****|1|1|2|
+|Duration of music|0|0|****|1|1|
+|Extra features|0|0|0|****|0|
 
 ## Problem Definition Statements
 ### Version 1.1
