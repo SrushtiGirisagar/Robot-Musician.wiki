@@ -29,7 +29,7 @@ Users: Guide
 |19.|Do you want a slot in the robot to place your tablet?|Yes|Function| 
 |20.|Dou you want only one instrument or multiple instruments to be played by robot?|One|Constraint|
 
-### Objectives 
+## Objectives 
 1. The robot should play piano.
 1. The robot should not harm the screen of the tablet.
 1. The robot should play the tune in less than 4 minutes.
@@ -49,7 +49,7 @@ Users: Guide
 ### Problem Definition Version 1.1
 Design a robot musician such that it play rock tune on a piano without harming the screen of the tablet in less than 4 minutes.
 
-##Constraints
+## Constraints
 1. The size of the robot should be 10 X 6 X 12 inches.
 1. The cost of robot should lie within range of Rs 8,000 to Rs 10,000.
 1. The minimum weight of the robots should be 2-3 kg's.
