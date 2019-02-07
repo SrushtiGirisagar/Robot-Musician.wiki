@@ -36,7 +36,7 @@ Users: Guide
 
 ## Problem Definition Statements
 ### Version 1.1
-Design a robot musician such that it play a piano and some some particular tunes for 3-4 minutes.
+Design a robot musician such that it play a piano and some particular tunes for 3-4 minutes.
 
 ### Version 1.2
 Design a robot musician such that it play a piano and some particular tunes for 3-4 minutes.It's size should not be more than 10 X 6 X 12 inches,it should weight 2-3 kg's and plays only 3-4 tunes.
