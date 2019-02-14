@@ -32,7 +32,6 @@ Users: Guide
 ## Objectives 
 1. The robot should play piano.
 1. The robot should not harm the screen of the tablet.
-1. The robot should play the tune in less than 4 minutes.
 1. The robot should play rock tune.
 1. The robot should be used for personal use.
 1. The robot should play the instrument through tablet.
@@ -64,9 +63,7 @@ Design a robot musician such that it plays a piano and some particular tunes for
 ## Functions
 1. The robot is controlled by remote.
 1. It should change the song on it's own.
-1. The robot should show the music notation.
 1. The robot should repeat particular tunes.
-1. The robot should show the battery status.
 1. The robot should have the slot to place the tablet.
 1. The robot should have the LED lighting on each finger.
 
