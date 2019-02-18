@@ -66,6 +66,7 @@ Design a robot musician such that it plays a piano and some particular tunes for
 1. The robot should repeat particular tunes.
 1. The robot should have the slot to place the tablet.
 1. The robot should have the LED lighting on each finger.
+1. Playing of music.
 
 ### Problem Definition Version 1.3 
 Design a robot musician such that it plays a piano and some particular tunes for 3-4 minutes,It's size should not be more than 10 X 6 X 12 inches,it should weigh about 2-3 kg's and plays only 3-4 tunes,the screen of the tablet should be 6.3 inch's,it should be connected to external speakers,the budget should range between Rs.8000 to Rs.10000.
