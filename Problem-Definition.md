@@ -32,7 +32,7 @@ Users: Guide
 ## Objectives 
 1. The robot should play piano.
 1. The robot should not harm the screen of the tablet.
-1. The robot should play rock tune.
+1. The robot should play multiple tune.
 1. The robot should be used for personal use.
 1. The robot should play the instrument through tablet.
 
