@@ -9,6 +9,6 @@
 ### Conceptual Design 2
 ![](https://user-images.githubusercontent.com/47130774/53006302-cced2180-33e9-11e9-96a9-b7479562855b.jpeg)
 ### Conceptual Design 3
-
+![](https://user-images.githubusercontent.com/47130774/53006967-2d309300-33eb-11e9-9f4c-970420990f56.jpeg)
 ### Conceptual Design 4
 ![](https://user-images.githubusercontent.com/47130774/53006459-19d0f800-33ea-11e9-96ee-7451dad1bd15.jpeg)
