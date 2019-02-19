@@ -6,5 +6,7 @@
 ![](https://user-images.githubusercontent.com/47130774/53004584-57cc1d00-33e6-11e9-8e77-e4df09867308.png)
 ### Conceptual Design 1 
 ![](https://user-images.githubusercontent.com/47130774/53005517-408e2f00-33e8-11e9-8cb8-dedaa6259502.jpeg)
+### Conceptual Design 2
+![](https://user-images.githubusercontent.com/47130774/53006302-cced2180-33e9-11e9-96a9-b7479562855b.jpeg)
 ### Conceptual Design 3
 ![](https://user-images.githubusercontent.com/47130774/53005901-096c4d80-33e9-11e9-9755-5a3ac3827c93.jpeg)
