@@ -2,7 +2,7 @@
 ![](https://user-images.githubusercontent.com/47130774/53144227-456df280-3550-11e9-9b38-2741e9818bad.png)
 ### Functional tree
 ![](https://user-images.githubusercontent.com/47130774/53003947-f9526f00-33e4-11e9-8769-ea2f269302ee.png)
-![](https://user-images.githubusercontent.com/47130774/53144118-d2fd1280-354f-11e9-9e94-13c9896815a4.png)
+![](https://user-images.githubusercontent.com/47130774/53144490-4ce1cb80-3551-11e9-9368-1b26d08c5231.png)
 ![](https://user-images.githubusercontent.com/47130774/53004584-57cc1d00-33e6-11e9-8e77-e4df09867308.png)
 ### Conceptual Design 1 
 ![](https://user-images.githubusercontent.com/47130774/53005517-408e2f00-33e8-11e9-8cb8-dedaa6259502.jpeg)
