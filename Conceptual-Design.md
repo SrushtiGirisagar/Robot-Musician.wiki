@@ -1,5 +1,5 @@
 ### Black Box Representation.
-![](https://user-images.githubusercontent.com/47130774/53143992-3dfa1980-354f-11e9-874b-4adfae80e772.png)
+![](https://user-images.githubusercontent.com/47130774/53144227-456df280-3550-11e9-9b38-2741e9818bad.png)
 ### Functional tree
 ![](https://user-images.githubusercontent.com/47130774/53003947-f9526f00-33e4-11e9-8769-ea2f269302ee.png)
 ![](https://user-images.githubusercontent.com/47130774/53144118-d2fd1280-354f-11e9-9e94-13c9896815a4.png)
